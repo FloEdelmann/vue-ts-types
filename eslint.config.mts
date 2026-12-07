@@ -29,6 +29,12 @@ export default defineConfig(
   eslintPluginPackageJson.configs.recommended,
   eslintPluginPackageJson.configs.stylistic,
   {
+    files: ['**/package.json'],
+    rules: {
+      'package-json/no-nonportable-scripts': 'error',
+    },
+  },
+  {
     files: ['**/*.ts', '**/*.mts'],
     extends: [
       namedRecommendedEslintConfig,
