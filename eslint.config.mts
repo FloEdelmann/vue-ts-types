@@ -159,6 +159,12 @@ export default defineConfig(
     },
   },
   {
+    files: ['**/package.json'],
+    rules: {
+      'package-json/no-nonportable-scripts': 'error',
+    },
+  },
+  {
     name: 'vue-ts-types/markdown',
     files: ['**/*.md'],
     language: 'markdown/gfm',
