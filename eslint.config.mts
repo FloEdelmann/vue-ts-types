@@ -144,7 +144,14 @@ export default defineConfig(
       'vitest/consistent-test-filename': 'off', // already covered by specific `include` path
       'vitest/max-expects': 'off', // more expect statements are needed for some tests
       'vitest/no-importing-vitest-globals': 'off', // conflicts with `vitest/prefer-importing-vitest-globals`
+      'vitest/padding-around-after-all-blocks': 'error',
+      'vitest/padding-around-after-each-blocks': 'error',
       'vitest/padding-around-all': 'off', // already covered by individual `padding` rules
+      'vitest/padding-around-before-all-blocks': 'error',
+      'vitest/padding-around-before-each-blocks': 'error',
+      'vitest/padding-around-describe-blocks': 'error',
+      'vitest/padding-around-expect-groups': 'error',
+      'vitest/padding-around-test-blocks': 'error',
       'vitest/prefer-expect-assertions': 'off', // too verbose
 
       '@typescript-eslint/no-non-null-assertion': 'off',
