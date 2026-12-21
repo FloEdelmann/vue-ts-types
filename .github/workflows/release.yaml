@@ -43,7 +43,7 @@ jobs:
       - name: 'Setup git'
         run: |
           git config user.name "Flo Edelmann"
-          git config user.email "florian-edelmann@online.de"
+          git config user.email "git@flo-edelmann.de"
       - name: 'Bump ${{ github.event.inputs.releaseType }} version'
         run: 'npm version ${{ github.event.inputs.releaseType }} --force -m "Version %s"'
       - name: 'Release new version'
