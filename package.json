@@ -59,7 +59,7 @@
     "@vitest/eslint-plugin": "^1.6.28",
     "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.2.0",
-    "eslint-plugin-package-json": "^1.15.0",
+    "eslint-plugin-package-json": "^1.15.1",
     "eslint-plugin-unicorn": "^81.0.2",
     "jiti": "^2.7.0",
     "lefthook": "^2.3.3",
